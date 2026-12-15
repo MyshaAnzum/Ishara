@@ -11,6 +11,8 @@ const sampleSchema = new mongoose.Schema(
     },
     signer: { type: String, default: "team" },
     status: { type: String, enum: ["pending", "approved"], default: "approved" },
+    // Module 2: community contribution-er ekta recording-er sob sample ek batch id-te thake
+    batch: { type: String, default: null, index: true },
   },
   { timestamps: true }
 );

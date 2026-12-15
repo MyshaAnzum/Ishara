@@ -1,4 +1,4 @@
-# Logs
+git commit -m "Complete my module"# Logs
 logs
 *.log
 npm-debug.log*
